@@ -1,0 +1,802 @@
+[
+  {
+    "Question": "Which article of the Indian Constitution is related to the failure of constitutional machinery in states (President's Rule)?",
+    "A": "Article 343",
+    "B": "Article 352",
+    "C": "Article 356",
+    "D": "Article 360",
+    "Correct": "C"
+  },
+  {
+    "Question": "The famous Indus Valley Civilization site 'Dholavira' is located in which current Indian state?",
+    "A": "Rajasthan",
+    "B": "Gujarat",
+    "C": "Haryana",
+    "D": "Punjab",
+    "Correct": "B"
+  },
+  {
+    "Question": "In which year was the Vijayanagara Empire founded by the brothers Harihara and Bukka?",
+    "A": "1326 AD",
+    "B": "1336 AD",
+    "C": "1346 AD",
+    "D": "1356 AD",
+    "Correct": "B"
+  },
+  {
+    "Question": "Who among the following was called the 'Father of Indian Unrest' by the British?",
+    "A": "Lala Lajpat Rai",
+    "B": "Bal Gangadhar Tilak",
+    "C": "Bipin Chandra Pal",
+    "D": "Bhagat Singh",
+    "Correct": "B"
+  },
+  {
+    "Question": "The famous Lucknow Pact of 1916 was signed between which two parties?",
+    "A": "Moderates and Extremists",
+    "B": "Imperial Legislative Council and the British",
+    "C": "Indian National Congress and Muslim League",
+    "D": "Swaraj Party and Congress",
+    "Correct": "C"
+  },
+  {
+    "Question": "During the tenure of which Governor-General was the practice of 'Sati' banned in India?",
+    "A": "Lord Dalhousie",
+    "B": "Lord William Bentinck",
+    "C": "Lord Canning",
+    "D": "Lord Curzon",
+    "Correct": "B"
+  },
+  {
+    "Question": "Loktak Lake, famous for its floating islands called 'Phumdis', is located in which Indian state?",
+    "A": "Mizoram",
+    "B": "Manipur",
+    "C": "Meghalaya",
+    "D": "Tripura",
+    "Correct": "B"
+  },
+  {
+    "Question": "Which of the following rivers does not form a delta but instead forms an estuary?",
+    "A": "Godavari",
+    "B": "Krishna",
+    "C": "Narmada",
+    "D": "Mahanadi",
+    "Correct": "C"
+  },
+  {
+    "Question": "The Indian Standard Time (IST) meridian passes through which of these cities?",
+    "A": "Mirzapur",
+    "B": "Patna",
+    "C": "Ranchi",
+    "D": "Ujjain",
+    "Correct": "A"
+  },
+  {
+    "Question": "Sadhbhavana Shikhar (Goodwill Peak) is the highest peak of which mountain range?",
+    "A": "Satpura Range",
+    "B": "Vindhya Range",
+    "C": "Aravalli Range",
+    "D": "Western Ghats",
+    "Correct": "B"
+  },
+  {
+    "Question": "Who was elected as the temporary President of the Constituent Assembly of India?",
+    "A": "Dr. Rajendra Prasad",
+    "B": "Dr. B.R. Ambedkar",
+    "C": "Dr. Sachchidanand Sinha",
+    "D": "Jawaharlal Nehru",
+    "Correct": "C"
+  },
+  {
+    "Question": "Under which Article can the Supreme Court issue writs for the enforcement of Fundamental Rights?",
+    "A": "Article 32",
+    "B": "Article 226",
+    "C": "Article 51A",
+    "D": "Article 14",
+    "Correct": "A"
+  },
+  {
+    "Question": "By which Constitutional Amendment Act was the Right to Education made a Fundamental Right?",
+    "A": "42nd Amendment",
+    "B": "44th Amendment",
+    "C": "86th Amendment",
+    "D": "91st Amendment",
+    "Correct": "C"
+  },
+  {
+    "Question": "The Comptroller and Auditor General (CAG) of India is appointed under which Article of the Constitution?",
+    "A": "Article 76",
+    "B": "Article 148",
+    "C": "Article 280",
+    "D": "Article 324",
+    "Correct": "B"
+  },
+  {
+    "Question": "In Economics, 'Giffen Goods' are related to which of the following?",
+    "A": "High-demand luxury goods",
+    "B": "Inferior goods for which the law of demand does not hold",
+    "C": "Capital goods",
+    "D": "Strictly regulated essential commodities",
+    "Correct": "B"
+  },
+  {
+    "Question": "Which nodal agency estimates the National Income in India?",
+    "A": "NITI Aayog",
+    "B": "Information and Broadcasting Ministry",
+    "C": "National Statistical Office (NSO)",
+    "D": "Ministry of Finance",
+    "Correct": "C"
+  },
+  {
+    "Question": "Insulin is produced by which organ in the human body?",
+    "A": "Liver",
+    "B": "Pancreas",
+    "C": "Spleen",
+    "D": "Gallbladder",
+    "Correct": "B"
+  },
+  {
+    "Question": "What is the SI unit of Work and Energy?",
+    "A": "Newton",
+    "B": "Joule",
+    "C": "Watt",
+    "D": "Pascal",
+    "Correct": "B"
+  },
+  {
+    "Question": "In the Modern Periodic Table, elements are arranged in the increasing order of their:",
+    "A": "Atomic Mass",
+    "B": "Atomic Number",
+    "C": "Number of Neutrons",
+    "D": "Valency",
+    "Correct": "B"
+  },
+  {
+    "Question": "The famous classical dance 'Sattriya' originated in which Indian state?",
+    "A": "Odisha",
+    "B": "Manipur",
+    "C": "Assam",
+    "D": "Kerala",
+    "Correct": "C"
+  },
+  {
+    "Question": "Kalibangan, a major Indus Valley Civilization site, was situated on the banks of which river?",
+    "A": "Ravi",
+    "B": "Bhogava",
+    "C": "Ghaggar",
+    "D": "Indus",
+    "Correct": "C"
+  },
+  {
+    "Question": "Which Mauryan ruler was called 'Amitraghata' (Slayer of enemies) by Greek writers?",
+    "A": "Chandragupta Maurya",
+    "B": "Bindusara",
+    "C": "Ashoka",
+    "D": "Dasharatha Maurya",
+    "Correct": "B"
+  },
+  {
+    "Question": "The famous poet Amir Khusrau was the court poet of which of the following Sultans?",
+    "A": "Iltutmish",
+    "B": "Alauddin Khalji",
+    "C": "Muhammad bin Tughluq",
+    "D": "Firoz Shah Tughlaq",
+    "Correct": "B"
+  },
+  {
+    "Question": "In which year did Akbar proclaim a new divine monotheistic idea called 'Din-i-Ilahi'?",
+    "A": "1575 AD",
+    "B": "1581 AD",
+    "C": "1582 AD",
+    "D": "1585 AD",
+    "Correct": "C"
+  },
+  {
+    "Question": "Who was the Viceroy of India during the Partition of Bengal in the year 1905?",
+    "A": "Lord Minto",
+    "B": "Lord Curzon",
+    "C": "Lord Chelmsford",
+    "D": "Lord Hardinge",
+    "Correct": "B"
+  },
+  {
+    "Question": "Mahatma Gandhi withdrew the Non-Cooperation Movement in 1922 due to which incident?",
+    "A": "Jallianwala Bagh Massacre",
+    "B": "Chauri Chaura Incident",
+    "C": "Kakori Train Robbery",
+    "D": "Gandhi-Irwin Pact",
+    "Correct": "B"
+  },
+  {
+    "Question": "Which is the oldest fold mountain range in the world?",
+    "A": "Himalayas",
+    "B": "Andes",
+    "C": "Aravalli Range",
+    "D": "Rockies",
+    "Correct": "C"
+  },
+  {
+    "Question": "Jog Falls is located on the Sharavati River in which Indian state?",
+    "A": "Kerala",
+    "B": "Karnataka",
+    "C": "Tamil Nadu",
+    "D": "Andhra Pradesh",
+    "Correct": "B"
+  },
+  {
+    "Question": "Which Strait separates India from Sri Lanka?",
+    "A": "Malacca Strait",
+    "B": "Palk Strait",
+    "C": "Sunda Strait",
+    "D": "Bering Strait",
+    "Correct": "B"
+  },
+  {
+    "Question": "Where is Barren Island, the only active volcano in India, located?",
+    "A": "Lakshadweep",
+    "B": "Andaman and Nicobar Islands",
+    "C": "Daman and Diu",
+    "D": "Puducherry",
+    "Correct": "B"
+  },
+  {
+    "Question": "Which part of the Indian Constitution deals with the Directive Principles of State Policy (DPSP)?",
+    "A": "Part II",
+    "B": "Part III",
+    "C": "Part IV",
+    "D": "Part V",
+    "Correct": "C"
+  },
+  {
+    "Question": "Who presides over the Joint Sitting of both Houses of Parliament?",
+    "A": "President of India",
+    "B": "Vice-President of India",
+    "C": "Speaker of the Lok Sabha",
+    "D": "Prime Minister",
+    "Correct": "C"
+  },
+  {
+    "Question": "What is the retirement age of High Court judges in India?",
+    "A": "60 years",
+    "B": "62 years",
+    "C": "65 years",
+    "D": "70 years",
+    "Correct": "B"
+  },
+  {
+    "Question": "How many functional matters are placed under the purview of Panchayati Raj Institutions in the 11th Schedule?",
+    "A": "18 subjects",
+    "B": "22 subjects",
+    "C": "29 subjects",
+    "D": "31 subjects",
+    "Correct": "C"
+  },
+  {
+    "Question": "What is the full form of 'CRR' in the banking sector?",
+    "A": "Credit Rating Ratio",
+    "B": "Cash Reserve Ratio",
+    "C": "Currency Return Rate",
+    "D": "Core Reserve Ratio",
+    "Correct": "B"
+  },
+  {
+    "Question": "Disguised Unemployment is primarily observed in which sector in India?",
+    "A": "Industrial Sector",
+    "B": "Service Sector",
+    "C": "Agricultural Sector",
+    "D": "IT Sector",
+    "Correct": "C"
+  },
+  {
+    "Question": "What is the chemical name of Vitamin C?",
+    "A": "Retinol",
+    "B": "Ascorbic Acid",
+    "C": "Tocopherol",
+    "D": "Thiamine",
+    "Correct": "B"
+  },
+  {
+    "Question": "The speed of sound is maximum in which medium?",
+    "A": "Vacuum",
+    "B": "Gas",
+    "C": "Liquid",
+    "D": "Solid",
+    "Correct": "D"
+  },
+  {
+    "Question": "What is the common commercial name of Sodium Bicarbonate?",
+    "A": "Washing Soda",
+    "B": "Baking Soda",
+    "C": "Bleaching Powder",
+    "D": "Common Salt",
+    "Correct": "B"
+  },
+  {
+    "Question": "The famous folk dance 'Kalbelia' belongs to which Indian state?",
+    "A": "Gujarat",
+    "B": "Madhya Pradesh",
+    "C": "Rajasthan",
+    "D": "Uttar Pradesh",
+    "Correct": "C"
+  },
+  {
+    "Question": "Which river is mentioned most frequently in the Rigveda?",
+    "A": "Ganga",
+    "B": "Yamuna",
+    "C": "Sindhu (Indus)",
+    "D": "Saraswati",
+    "Correct": "C"
+  },
+  {
+    "Question": "The First Buddhist Council was held under the patronage of which ruler?",
+    "A": "Ashoka",
+    "B": "Kalashoka",
+    "C": "Kanishka",
+    "D": "Ajatashatru",
+    "Correct": "D"
+  },
+  {
+    "Question": "Who completed the construction of the Qutub Minar?",
+    "A": "Qutb-ud-din Aibak",
+    "B": "Iltutmish",
+    "C": "Razia Sultana",
+    "D": "Balban",
+    "Correct": "B"
+  },
+  {
+    "Question": "The Second Battle of Panipat (1556 AD) was fought between Akbar and whom?",
+    "A": "Sher Shah Suri",
+    "B": "Hemu",
+    "C": "Ibrahim Lodi",
+    "D": "Rana Sanga",
+    "Correct": "B"
+  },
+  {
+    "Question": "Who led the 'Bardoli Satyagraha' in the year 1928?",
+    "A": "Mahatma Gandhi",
+    "B": "Jawaharlal Nehru",
+    "C": "Sardar Vallabhbhai Patel",
+    "D": "Acharya J.B. Kripalani",
+    "Correct": "C"
+  },
+  {
+    "Question": "Who is considered the 'Father of Indian Civil Services' during British rule?",
+    "A": "Lord Wellesley",
+    "B": "Lord Cornwallis",
+    "C": "Lord William Bentinck",
+    "D": "Lord Ripon",
+    "Correct": "B"
+  },
+  {
+    "Question": "Which is the largest state of India in terms of geographical area?",
+    "A": "Madhya Pradesh",
+    "B": "Uttar Pradesh",
+    "C": "Maharashtra",
+    "D": "Rajasthan",
+    "Correct": "D"
+  },
+  {
+    "Question": "Which mountain pass connects Srinagar to Leh?",
+    "A": "Nathu La Pass",
+    "B": "Zoji La Pass",
+    "C": "Shipki La Pass",
+    "D": "Baralacha La Pass",
+    "Correct": "B"
+  },
+  {
+    "Question": "Which soil type is considered most suitable for the cultivation of cotton?",
+    "A": "Alluvial Soil",
+    "B": "Red Soil",
+    "C": "Black Soil (Regur)",
+    "D": "Laterite Soil",
+    "Correct": "C"
+  },
+  {
+    "Question": "Simlipal National Park is located in which Indian state?",
+    "A": "West Bengal",
+    "B": "Odisha",
+    "C": "Jharkhand",
+    "D": "Chhattisgarh",
+    "Correct": "B"
+  },
+  {
+    "Question": "The concept of Single Citizenship in the Indian Constitution is borrowed from which country?",
+    "A": "United States of America",
+    "B": "United Kingdom",
+    "C": "Canada",
+    "D": "Australia",
+    "Correct": "B"
+  },
+  {
+    "Question": "Under which Article does the President constitute the Finance Commission every five years?",
+    "A": "Article 110",
+    "B": "Article 280",
+    "C": "Article 360",
+    "D": "Article 312",
+    "Correct": "B"
+  },
+  {
+    "Question": "Who is the Ex-officio Chairman of the Rajya Sabha?",
+    "A": "President of India",
+    "B": "Vice-President of India",
+    "C": "Prime Minister",
+    "D": "Minister of Parliamentary Affairs",
+    "Correct": "B"
+  },
+  {
+    "Question": "Which Article of the Indian Constitution deals with the Abolition of Untouchability?",
+    "A": "Article 15",
+    "B": "Article 16",
+    "C": "Article 17",
+    "D": "Article 18",
+    "Correct": "C"
+  },
+  {
+    "Question": "On which date was the Goods and Services Tax (GST) implemented in India?",
+    "A": "January 1, 2017",
+    "B": "April 1, 2017",
+    "C": "July 1, 2017",
+    "D": "October 2, 2017",
+    "Correct": "C"
+  },
+  {
+    "Question": "Where is the headquarters of the International Monetary Fund (IMF) located?",
+    "A": "Geneva",
+    "B": "New York",
+    "C": "Washington D.C.",
+    "D": "Paris",
+    "Correct": "C"
+  },
+  {
+    "Question": "Which cell organelle is famously known as the 'Powerhouse of the Cell'?",
+    "A": "Ribosome",
+    "B": "Lysosome",
+    "C": "Mitochondria",
+    "D": "Golgi Body",
+    "Correct": "C"
+  },
+  {
+    "Question": "A 'Light Year' is a unit used to measure which physical quantity?",
+    "A": "Time",
+    "B": "Distance",
+    "C": "Intensity of Light",
+    "D": "Mass",
+    "Correct": "B"
+  },
+  {
+    "Question": "What is the chemical name of Laughing Gas?",
+    "A": "Nitric Oxide",
+    "B": "Nitrous Oxide",
+    "C": "Nitrogen Dioxide",
+    "D": "Sodium Nitrate",
+    "Correct": "B"
+  },
+  {
+    "Question": "Pandit Hari Prasad Chaurasia is associated with which musical instrument?",
+    "A": "Sitar",
+    "B": "Flute",
+    "C": "Tabla",
+    "D": "Shehnai",
+    "Correct": "B"
+  },
+  {
+    "Question": "The famous Gayatri Mantra is found in which Mandala of the Rigveda?",
+    "A": "3rd Mandala",
+    "B": "7th Mandala",
+    "C": "9th Mandala",
+    "D": "10th Mandala",
+    "Correct": "A"
+  },
+  {
+    "Question": "Who was the legendary physician/ayurvedacharya in the court of Chandragupta II (Vikramaditya)?",
+    "A": "Charaka",
+    "B": "Susruta",
+    "C": "Dhanvantari",
+    "D": "Varahamihira",
+    "Correct": "C"
+  },
+  {
+    "Question": "Qutb-ud-din Aibak, the founder of the Slave Dynasty, died while playing which sport?",
+    "A": "Chaugan (Polo)",
+    "B": "Hunting",
+    "C": "Archery",
+    "D": "Chariot Racing",
+    "Correct": "A"
+  },
+  {
+    "Question": "The reign of which Mughal emperor is regarded as the 'Golden Age of Mughal Architecture'?",
+    "A": "Akber",
+    "B": "Jahangir",
+    "C": "Shah Jahan",
+    "D": "Aurangzeb",
+    "Correct": "C"
+  },
+  {
+    "Question": "Who was the Governor-General of India during the Revolt of 1857?",
+    "A": "Lord Dalhousie",
+    "B": "Lord Canning",
+    "C": "Lord Hardinge",
+    "D": "Lord Ellenborough",
+    "Correct": "B"
+  },
+  {
+    "Question": "Who founded the All India Forward Bloc in the year 1939?",
+    "A": "Subhas Chandra Bose",
+    "B": "Rash Behari Bose",
+    "C": "Bhagat Singh",
+    "D": "Lala Hardayal",
+    "Correct": "A"
+  },
+  {
+    "Question": "Earth rotates on its axis from which direction to which direction?",
+    "A": "East to West",
+    "B": "West to East",
+    "C": "North to South",
+    "D": "South to North",
+    "Correct": "B"
+  },
+  {
+    "Question": "Which is the largest natural freshwater lake in India?",
+    "A": "Chilika Lake",
+    "B": "Wular Lake",
+    "C": "Sambhar Lake",
+    "D": "Didwana Lake",
+    "Correct": "B"
+  },
+  {
+    "Question": "Which river is also known as the 'Dakshin Ganga' (Ganga of the South)?",
+    "A": "Krishna",
+    "B": "Godavari",
+    "C": "Kaveri",
+    "D": "Mahanadi",
+    "Correct": "B"
+  },
+  {
+    "Question": "Which type of trees are predominantly found in the Sundarbans Delta?",
+    "A": "Teak",
+    "B": "Sundari (Mangrove)",
+    "C": "Pine",
+    "D": "Sandalwood",
+    "Correct": "B"
+  },
+  {
+    "Question": "What is the tenure of a member of the Rajya Sabha?",
+    "A": "4 years",
+    "B": "5 years",
+    "C": "6 years",
+    "D": "Permanent",
+    "Correct": "C"
+  },
+  {
+    "Question": "Who described the Right to Constitutional Remedies (Article 32) as the 'Heart and Soul' of the Constitution?",
+    "A": "Jawaharlal Nehru",
+    "B": "Dr. B.R. Ambedkar",
+    "C": "Sardar Patel",
+    "D": "Dr. Rajendra Prasad",
+    "Correct": "B"
+  },
+  {
+    "Question": "What is the minimum age limit to become a member of the Lok Sabha?",
+    "A": "18 years",
+    "B": "21 years",
+    "C": "25 years",
+    "D": "30 years",
+    "Correct": "C"
+  },
+  {
+    "Question": "The Fundamental Duties in the Indian Constitution were inspired by the constitution of which country?",
+    "A": "USA",
+    "B": "USSR (Soviet Union)",
+    "C": "France",
+    "D": "Germany",
+    "Correct": "B"
+  },
+  {
+    "Question": "Who serves as the Chairman of the NITI Aayog in India?",
+    "A": "The President",
+    "B": "The Prime Minister",
+    "C": "The Finance Minister",
+    "D": "The Governor of RBI",
+    "Correct": "B"
+  },
+  {
+    "Question": "Where is the headquarters of the World Bank Group located?",
+    "A": "London",
+    "B": "Paris",
+    "C": "Washington D.C.",
+    "D": "Geneva",
+    "Correct": "C"
+  },
+  {
+    "Question": "What is the normal pH value of human blood?",
+    "A": "6.4",
+    "B": "7.0",
+    "C": "7.4",
+    "D": "8.2",
+    "Correct": "C"
+  },
+  {
+    "Question": "Which instrument is used to measure electric current in a circuit?",
+    "A": "Voltmeter",
+    "B": "Ammeter",
+    "C": "Galvanometer",
+    "D": "Barometer",
+    "Correct": "B"
+  },
+  {
+    "Question": "Which acid is primarily present in Vinegar?",
+    "A": "Citric Acid",
+    "B": "Acetic Acid",
+    "C": "Lactic Acid",
+    "D": "Tartaric Acid",
+    "Correct": "B"
+  },
+  {
+    "Question": "Ustad Zakir Hussain is a world-renowned master of which musical instrument?",
+    "A": "Sarod",
+    "B": "Sitar",
+    "C": "Tabla",
+    "D": "Santoor",
+    "Correct": "C"
+  },
+  {
+    "Question": "Who was the 24th and final Tirthankara of Jainism?",
+    "A": "Rishabhanatha",
+    "B": "Parshvanatha",
+    "C": "Mahavira",
+    "D": "Neminatha",
+    "Correct": "C"
+  },
+  {
+    "Question": "In which year did the Kalinga War take place, transforming the life of Emperor Ashoka?",
+    "A": "261 BC",
+    "B": "269 BC",
+    "C": "250 BC",
+    "D": "78 AD",
+    "Correct": "A"
+  },
+  {
+    "Question": "The famous Chinese traveler Hiuen Tsang visited India during the reign of which king?",
+    "A": "Chandragupta Maurya",
+    "B": "Harshavardhana",
+    "C": "Samudragupta",
+    "D": "Chandragupta II",
+    "Correct": "B"
+  },
+  {
+    "Question": "The famous Vijayanagara King, Krishnadeva Raya, belonged to which dynasty?",
+    "A": "Sangama Dynasty",
+    "B": "Saluva Dynasty",
+    "C": "Tuluva Dynasty",
+    "D": "Aravidu Dynasty",
+    "Correct": "C"
+  },
+  {
+    "Question": "Who was the first Muslim President of the Indian National Congress?",
+    "A": "Badruddin Tyabji",
+    "B": "Maulana Abul Kalam Azad",
+    "C": "Sir Syed Ahmed Khan",
+    "D": "Hakim Ajmal Khan",
+    "Correct": "A"
+  },
+  {
+    "Question": "Who founded the Ghadar Party in San Francisco in the year 1913?",
+    "A": "Lala Hardayal",
+    "B": "Bhagat Singh",
+    "C": "V.D. Savarkar",
+    "D": "Chandrashekhar Azad",
+    "Correct": "A"
+  },
+  {
+    "Question": "Which planet is the hottest planet in our solar system?",
+    "A": "Mercury",
+    "B": "Venus",
+    "C": "Mars",
+    "D": "Jupiter",
+    "Correct": "B"
+  },
+  {
+    "Question": "Which river is popularly called 'Vridha Ganga' (Old Ganga)?",
+    "A": "Krishna",
+    "B": "Godavari",
+    "C": "Kaveri",
+    "D": "Mahanadi",
+    "Correct": "B"
+  },
+  {
+    "Question": "Majuli, the largest river island in the world, is located in which Indian state?",
+    "A": "Arunachal Pradesh",
+    "B": "Assam",
+    "C": "West Bengal",
+    "D": "Odisha",
+    "Correct": "B"
+  },
+  {
+    "Question": "Which Indian state has the highest number of National Parks?",
+    "A": "Assam",
+    "B": "Uttarakhand",
+    "C": "Madhya Pradesh",
+    "D": "Rajasthan",
+    "Correct": "C"
+  },
+  {
+    "Question": "Which Article of the Directive Principles directs the State to secure a Uniform Civil Code (UCC) for citizens?",
+    "A": "Article 40",
+    "B": "Article 44",
+    "C": "Article 48",
+    "D": "Article 50",
+    "Correct": "B"
+  },
+  {
+    "Question": "Who appoints the Chief Election Commissioner (CEC) of India?",
+    "A": "The Prime Minister",
+    "B": "The Parliament",
+    "C": "The President of India",
+    "D": "The Chief Justice of India",
+    "Correct": "C"
+  },
+  {
+    "Question": "A Money Bill can be introduced exclusively in which house of the Parliament?",
+    "A": "Rajya Sabha",
+    "B": "Lok Sabha",
+    "C": "Either House of Parliament",
+    "D": "Joint Sitting of Parliament",
+    "Correct": "B"
+  },
+  {
+    "Question": "Which committee recommended the implementation of a 3-tier Panchayati Raj system in India?",
+    "A": "Balwant Rai Mehta Committee",
+    "B": "Ashok Mehta Committee",
+    "C": "L.M. Singhvi Committee",
+    "D": "Sarkaria Commission",
+    "Correct": "A"
+  },
+  {
+    "Question": "Who holds the sole legal authority for the minting of coins in India?",
+    "A": "Reserve Bank of India",
+    "B": "Government of India (Ministry of Finance)",
+    "C": "State Bank of India",
+    "D": "Security Printing and Minting Corporation",
+    "Correct": "B"
+  },
+  {
+    "Question": "Which is the largest gland in the human body?",
+    "A": "Thyroid",
+    "B": "Pancreas",
+    "C": "Liver",
+    "D": "Pituitary",
+    "Correct": "C"
+  },
+  {
+    "Question": "What type of mirror is utilized as a rear-view mirror in motor vehicles?",
+    "A": "Concave Mirror",
+    "B": "Convex Mirror",
+    "C": "Plane Mirror",
+    "D": "Cylindrical Mirror",
+    "Correct": "B"
+  },
+  {
+    "Question": "The protective ozone layer is located within which layer of the Earth's atmosphere?",
+    "A": "Troposphere",
+    "B": "Stratosphere",
+    "C": "Mesosphere",
+    "D": "Exosphere",
+    "Correct": "B"
+  },
+  {
+    "Question": "Deficiency of which element leads to the enlargement of the thyroid gland, known as Goitre?",
+    "A": "Iron",
+    "B": "Calcium",
+    "C": "Iodine",
+    "D": "Vitamin D",
+    "Correct": "C"
+  },
+  {
+    "Question": "'Yakshagana' is a traditional theater-dance form native to which Indian state?",
+    "A": "Kerala",
+    "B": "Karnataka",
+    "C": "Tamil Nadu",
+    "D": "Andhra Pradesh",
+    "Correct": "B"
+  }
+]
